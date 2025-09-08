@@ -38,7 +38,16 @@ O projeto é ideal para desenvolvedores e equipes que desejam validar a robustez
 
 ```bash
 docker build -t mba_challenge2 .
-docker run --rm mba_challenge2
+# Exemplo de uso:
+docker run --rm mba_challenge2 \
+	-url "https://sua-url.com" \
+	-requests 1000 \
+	-concurrency 10
+
+# Parâmetros obrigatórios:
+#   -url           URL do serviço a ser testado
+#   -requests      Total de requisições a serem feitas
+#   -concurrency   Número de chamadas simultâneas
 ```
 
 ## Estrutura sugerida para novos módulos
